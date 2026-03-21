@@ -1,5 +1,15 @@
 > [!NOTE]
-> Este fork implementa a captura automática do log de todos os serviços existentes na conta do Railway.
+> Este fork implementa a captura automática do log de todos os serviços existentes na conta do Railway. (#1)
+> Ao carregar, lista todos os projetos > environments > services > deploys e cria um websocket para receber o log.
+>
+> A configuração padrão utilizada para envio:
+>
+> `LOCOMOTIVE_WEBHOOK_MODE=loki`
+>
+> `LOCOMOTIVE_WEBHOOK_URL=https://alloy.lgtm.einscricao.app/loki/api/v1/push`
+>
+> [Railway](https://railway.com/project/c43666a0-274e-4b99-8b89-0912f25af250/service/7635aba6-2588-4da5-b2a8-e5795c6ec6ca?environmentId=cc8b1df4-02e6-419b-bd7b-f5a1bdc5e8e1)
+>
 > Responsável: @neves
 
 # locomotive
