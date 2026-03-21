@@ -1,3 +1,7 @@
+> [!NOTE]
+> Este fork implementa a captura automática do log de todos os serviços existentes na conta do Railway.
+> Responsável: @neves
+
 # locomotive
 
 A Railway sidecar service for sending webhook events when new logs are received.
